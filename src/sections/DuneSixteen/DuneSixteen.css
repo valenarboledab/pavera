@@ -143,8 +143,11 @@
   transition: color 0.18s ease;
 }
 
+@media (hover: hover) and (pointer: fine) {
+
 .d16__col a:hover {
   color: #f97316;
+}
 }
 
 /* ---------- rule + bottom ---------- */
@@ -182,9 +185,12 @@
   transition: color 0.18s ease, transform 0.18s ease;
 }
 
+@media (hover: hover) and (pointer: fine) {
+
 .d16__social:hover {
   color: #f97316;
   transform: translateY(-2px);
+}
 }
 
 .d16__social svg {
@@ -326,9 +332,12 @@
   transition: background 0.2s ease, transform 0.2s ease;
 }
 
+@media (hover: hover) and (pointer: fine) {
+
 .d16f__btn:hover {
   background: #e8690c;
   transform: translateY(-2px);
+}
 }
 
 .d16f__btn svg {
@@ -344,9 +353,12 @@
   transition: color 0.18s ease, border-color 0.18s ease;
 }
 
+@media (hover: hover) and (pointer: fine) {
+
 .d16f__email:hover {
   color: #f97316;
   border-color: currentColor;
+}
 }
 
 @media (max-width: 767px) {

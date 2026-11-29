@@ -11,3 +11,20 @@
 html { scroll-behavior: smooth; scroll-padding-top: 72px; }
 body { margin: 0; font-family: 'Inter', system-ui, sans-serif; color: #16181d; background: #fff; -webkit-font-smoothing: antialiased; }
 @media (prefers-reduced-motion: reduce) { html { scroll-behavior: auto; } }
+
+/* ── Emil Kowalski · mobile-native ── */
+html { -webkit-tap-highlight-color: transparent; }
+a, button, [role="button"], label, summary { touch-action: manipulation; }
+button, [role="button"] { -webkit-user-select: none; user-select: none; }
+/* emil-design-eng: botones que se hunden al tocarlos */
+:where(button:not(:disabled), a[class*="rounded-full"], .d16f__btn):active { transform: scale(0.97); }
+
+/* choreograph: la portada entra en ola */
+@keyframes al-rise { from { opacity: 0; transform: translateY(14px); } }
+.al-rise { animation: al-rise 0.7s cubic-bezier(0.23, 1, 0.32, 1) var(--d, 0ms) both; }
+
+@media (prefers-reduced-motion: reduce) {
+  :where(button, a[class*="rounded-full"], .d16f__btn):active { transform: none; }
+  .al-rise { animation: al-fade 0.3s ease both; }
+  @keyframes al-fade { from { opacity: 0; } }
+}

@@ -65,11 +65,17 @@
       background-size 0.45s cubic-bezier(0.2, 0.7, 0.2, 1),
       color 0.3s;
   }
-  .reyard-ink-link:hover,
   .reyard-ink-link:focus-visible {
     background-size: 100% 1px;
     color: #fff;
     outline: none;
+  }
+  @media (hover: hover) and (pointer: fine) {
+  .reyard-ink-link:hover {
+    background-size: 100% 1px;
+    color: #fff;
+    outline: none;
+  }
   }
 
   /* The scene is 16:9 with the horizon at ~68%. On lg+ it fills the footer;

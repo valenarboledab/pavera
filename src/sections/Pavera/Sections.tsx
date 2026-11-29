@@ -1,3 +1,4 @@
+import type React from 'react';
 import {useEffect, useMemo, useState, type FormEvent, type ReactNode} from 'react';
 import {Mark} from '../Reyard/Mark';
 import {POSTER_SRC, VIDEO_SRC} from '../Reyard/content';
@@ -50,11 +51,11 @@ export function Hero() {
       </nav>
 
       <div className={`${wrap} relative z-10 w-full px-[max(5vw,16px)] pt-[clamp(32px,10vh,120px)] lg:pt-[5vh] lg:text-center`}>
-        <h1 className={`${display} max-w-[14ch] text-[clamp(40px,5.6vw,76px)] lg:mx-auto lg:max-w-[20ch] lg:text-[clamp(44px,4.2vw,68px)]`}>Pavimentos que duran más que la obra</h1>
-        <p className="mt-5 mb-8 max-w-[44ch] text-[clamp(17px,1.4vw,20px)] text-white/90 lg:mx-auto lg:max-w-[56ch]">
+        <h1 style={{'--d':'0ms'} as React.CSSProperties} className={`al-rise ${display} max-w-[14ch] text-[clamp(40px,5.6vw,76px)] lg:mx-auto lg:max-w-[20ch] lg:text-[clamp(44px,4.2vw,68px)]`}>Pavimentos que duran más que la obra</h1>
+        <p style={{'--d':'110ms'} as React.CSSProperties} className="al-rise mt-5 mb-8 max-w-[44ch] text-[clamp(17px,1.4vw,20px)] text-white/90 lg:mx-auto lg:max-w-[56ch]">
           Asfalto, concreto y adoquín para entradas, parqueaderos, vías privadas y plazas. Diseñamos la estructura, la construimos y la mantenemos.
         </p>
-        <div className="flex flex-wrap gap-3 lg:justify-center">
+        <div style={{'--d':'190ms'} as React.CSSProperties} className="al-rise flex flex-wrap gap-3 lg:justify-center">
           <a href="#cotizar" className={`${btn} bg-white text-reyard-sky`}>Calcular mi proyecto</a>
           <a href="#servicios" className={`${btn} bg-white/25 backdrop-blur-sm`}>Ver servicios</a>
         </div>
@@ -202,7 +203,7 @@ export function Quote() {
             </label>
             <div aria-live="polite" className="rounded-2xl bg-reyard-sky p-5 text-white">
               <span className="text-[15px] text-white/85">Estimado referencial</span>
-              <b className="block font-reyard-display text-[clamp(24px,2.4vw,36px)] font-bold">{est?.range ?? '—'}</b>
+              <b className="block font-reyard-display text-[clamp(24px,2.4vw,36px)] font-bold tabular-nums">{est?.range ?? '—'}</b>
               <span className="text-[15px] text-white/85">{est ? `${est.per} por m² aprox. (COP)` : 'Escribe el área'}</span>
             </div>
             <p className="text-[13px] text-slate-500">Precios de ejemplo: ajústalos en src/sections/Pavera/content.ts.</p>
