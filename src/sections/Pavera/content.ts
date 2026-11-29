@@ -37,13 +37,13 @@ export const projects = [
   {title: 'Plaza peatonal', text: 'Adoquín de arcilla', hue: -15},
 ];
 
-// Precios de EJEMPLO por m² en COP: pon tus tarifas reales.
+// Precios de EJEMPLO por m² en COP (de menor a mayor). Cambia aquí por las tarifas reales.
 export const materials = [
+  {name: 'Solo sellado', price: 22000},
   {name: 'Asfalto', price: 95000},
   {name: 'Concreto rígido', price: 120000},
   {name: 'Adoquín', price: 140000},
   {name: 'Concreto estampado', price: 165000},
-  {name: 'Solo sellado', price: 22000},
 ];
 
 export const conditions = [

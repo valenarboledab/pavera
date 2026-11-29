@@ -152,7 +152,7 @@ const money = (n: number) => '$' + Math.round(n).toLocaleString('es-CO');
 
 export function Quote() {
   const [area, setArea] = useState(() => { try { return localStorage.getItem('pv-area') ?? '120'; } catch { return '120'; } });
-  const [mat, setMat] = useState(0);
+  const [mat, setMat] = useState(1);
   const [cond, setCond] = useState(0);
   const [sent, setSent] = useState('');
 
@@ -206,7 +206,7 @@ export function Quote() {
               <b className="block font-reyard-display text-[clamp(24px,2.4vw,36px)] font-bold tabular-nums">{est?.range ?? '—'}</b>
               <span className="text-[15px] text-white/85">{est ? `${est.per} por m² aprox. (COP)` : 'Escribe el área'}</span>
             </div>
-            <p className="text-[13px] text-slate-500">Precios de ejemplo: ajústalos en src/sections/Pavera/content.ts.</p>
+            <p className="text-[13px] text-slate-500">Valores de referencia por m² en pesos colombianos, con un margen de −10 % a +15 %. El precio final se confirma en la visita técnica.</p>
           </div>
         </div>
 
