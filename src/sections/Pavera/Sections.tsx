@@ -134,7 +134,7 @@ export function Projects() {
         <div className="mt-10 grid gap-5 sm:grid-cols-2 lg:grid-cols-3">
           {projects.map((p) => (
             <article key={p.title} className="overflow-hidden rounded-3xl border border-slate-200 bg-pavera-soft">
-              <div className="aspect-[16/9] bg-cover bg-bottom sm:aspect-[4/3]" style={{backgroundImage: `url(${POSTER_SRC})`, filter: `hue-rotate(${p.hue}deg)`}} />
+              <div className="aspect-[16/9] bg-cover bg-center sm:aspect-[4/3]" role="img" aria-label={p.title} style={{backgroundImage: `url(${import.meta.env.BASE_URL}${p.img})`}} />
               <div className="p-5">
                 <h3 className="font-reyard-display text-xl font-bold">{p.title}</h3>
                 <p className="mt-1 text-[15px] text-slate-600">{p.text}</p>
@@ -142,7 +142,6 @@ export function Projects() {
             </article>
           ))}
         </div>
-        <p className="mt-4 text-[13px] text-slate-500">Imágenes de relleno: cámbialas por fotos de tus obras en content.ts.</p>
       </div>
     </section>
   );

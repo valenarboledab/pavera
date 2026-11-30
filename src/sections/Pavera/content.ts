@@ -30,11 +30,11 @@ export const steps = [
   ['Entrega y garantía', 'Recorrido final, recomendaciones de uso y plan de mantenimiento.'],
 ] as const;
 
-// `hue` tiñe la imagen de relleno; reemplázala por fotos reales.
+// Imágenes de referencia en public/proyectos/: cámbialas por fotos de tus obras cuando las tengas.
 export const projects = [
-  {title: 'Entrada de garaje', text: 'Concreto estampado · residencial', hue: 0},
-  {title: 'Parqueadero comercial', text: 'Asfalto con demarcación', hue: 20},
-  {title: 'Plaza peatonal', text: 'Adoquín de arcilla', hue: -15},
+  {title: 'Entrada de garaje', text: 'Concreto estampado · residencial', img: 'proyectos/garaje.jpg'},
+  {title: 'Parqueadero comercial', text: 'Asfalto con demarcación', img: 'proyectos/parqueadero.jpg'},
+  {title: 'Plaza peatonal', text: 'Adoquín de arcilla', img: 'proyectos/plaza.jpg'},
 ];
 
 // Precios de EJEMPLO por m² en COP (de menor a mayor). Cambia aquí por las tarifas reales.
